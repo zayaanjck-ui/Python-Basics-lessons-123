@@ -1,0 +1,5 @@
+print("Hello")
+print("What are you doing today?")
+print(1)
+print(1+7)
+print(81/8)
